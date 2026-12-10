@@ -1,0 +1,20 @@
+common:
+  tags:
+    - subsys
+    - ipc
+    - ci_tests_subsys_ipc
+  harness: ztest
+  sysbuild: true
+  extra_args:
+    - ipc_performance_SNIPPET=nordic-flpr
+  platform_allow:
+    - nrf54lm20dk/nrf54lm20a/cpuapp
+    - nrf54lm20dk/nrf54lm20b/cpuapp
+  integration_platforms:
+    - nrf54lm20dk/nrf54lm20b/cpuapp
+
+tests:
+  subsys.ipc.ipc_performance:
+    extra_configs:
+      remote_CONFIG_TEST_REQUESTED_CPU_LOAD=0
+

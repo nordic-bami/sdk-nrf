@@ -1,0 +1,17 @@
+/*
+ * Copyright (c) 2026 Nordic Semiconductor ASA
+ *
+ * SPDX-License-Identifier: LicenseRef-Nordic-5-Clause
+ */
+
+// #include <nordic/nrf54lm20_a_b_ipc_shared_ram.dtsi>
+
+/ {
+	aliases {
+		tst-timer = &timer20;
+	};
+};
+
+&timer20 {
+	status = "okay";
+};
